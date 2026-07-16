@@ -1,0 +1,219 @@
+/* ========================================
+   CANDIDATE DASHBOARD - DESIGN PREMIUM
+   Compatible avec styles1.css - S'ajoute SANS conflit
+   Palette verte, Inter, ombres douces, radius
+   ======================================== */
+
+/* ========================================
+   CARTE ANNONCE - PROFIL CARD
+   ======================================== */
+   .profil-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    transition: var(--transition-base);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+}
+
+.profil-card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+    border-color: var(--primary-light);
+}
+
+/* ========================================
+   HEADER DE LA CARTE
+   ======================================== */
+.profil-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+    gap: 1rem;
+}
+
+.profil-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 0;
+    color: var(--color-text);
+    letter-spacing: -0.02em;
+    line-height: 1.3;
+}
+
+/* Badge urgence */
+.urgence-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 1.5rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.urgence-urgent {
+    background: var(--danger-light);
+    color: var(--danger);
+    border: 1.5px solid var(--danger);
+}
+
+.urgence-moyen {
+    background: var(--warning-light);
+    color: var(--warning);
+    border: 1.5px solid #fbbf24;
+}
+
+.urgence-faible {
+    background: var(--success-light);
+    color: var(--success);
+    border: 1.5px solid var(--success);
+}
+
+/* ========================================
+   DÉTAILS EN GRILLE
+   ======================================== */
+.profil-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.detail-label {
+    font-size: 0.8125rem;
+    color: var(--color-muted);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.detail-value {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.date-limite {
+    color: var(--danger);
+    font-weight: 600;
+}
+
+/* ========================================
+   BOUTON POSTULER
+   ======================================== */
+.btn-postuler {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 0.625rem 1.5rem;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9375rem;
+    transition: var(--transition-fast);
+    box-shadow: var(--shadow-xs);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    float: right;
+}
+
+.btn-postuler:hover {
+    background: var(--primary-dark);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-postuler:active {
+    transform: translateY(0);
+}
+
+/* ========================================
+   TITRE SECTION + COMPTEUR
+   ======================================== */
+.card-body > div[style*="display:flex"] {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.card-body > div[style*="display:flex"] h5 {
+    margin: 0;
+    font-size: 1.375rem;
+    font-weight: 700;
+    color: var(--color-text);
+}
+
+.card-body > div[style*="display:flex"] div {
+    font-weight: 600;
+    color: var(--primary);
+    background: var(--primary-lighter);
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.875rem;
+}
+
+/* ========================================
+   AUCUNE ANNONCE
+   ======================================== */
+.profil-card:empty,
+.profil-card p {
+    text-align: center;
+    color: var(--color-muted);
+    font-style: italic;
+    padding: 2rem;
+    font-size: 1rem;
+}
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+@media (max-width: 768px) {
+    .profil-details {
+        grid-template-columns: 1fr;
+    }
+    
+    .profil-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .btn-postuler {
+        width: 100%;
+        justify-content: center;
+        float: none;
+        margin-top: 1rem;
+    }
+    
+    .card-body > div[style*="display:flex"] {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+    
+    .card-body > div[style*="display:flex"] div {
+        align-self: flex-end;
+    }
+}
+
+@media (max-width: 576px) {
+    .profil-card {
+        padding: 1.25rem;
+    }
+    
+    .profil-title {
+        font-size: 1.125rem;
+    }
+}

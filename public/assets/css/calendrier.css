@@ -1,0 +1,85 @@
+/* 🌿 Style global du calendrier */
+#calendar {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #111; /* fond sombre */
+    border-radius: 18px;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.4);
+    border: 1px solid #1f1f1f;
+  }
+  
+  /* 🧭 En-tête du calendrier */
+  .fc-toolbar-title {
+    font-size: 1.8rem !important;
+    font-weight: 700;
+    color: #e8f5e9; /* blanc cassé avec nuance verte */
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  }
+  
+  /* 🟢 Boutons de navigation */
+  .fc-button {
+    border-radius: 12px !important;
+    padding: 8px 16px !important;
+    font-size: 0.95rem !important;
+    background: linear-gradient(135deg, #1b5e20, #2e7d32) !important; /* vert sombre dégradé */
+    border: 1px solid #1b5e20 !important;
+    color: #fff !important;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 8px rgba(46, 125, 50, 0.3);
+  }
+  
+  .fc-button:hover {
+    background: linear-gradient(135deg, #2e7d32, #43a047) !important;
+    box-shadow: 0 5px 12px rgba(67, 160, 71, 0.4);
+    transform: translateY(-2px);
+  }
+  
+  .fc-button:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 6px rgba(27, 94, 32, 0.3);
+  }
+  
+  /* 📅 Événements = entretiens */
+  .fc-event {
+    border: none !important;
+    border-radius: 10px !important; /* arrondi doux */
+    padding: 6px 10px !important;
+    text-align: center !important;
+    background: linear-gradient(135deg, #388e3c, #1b5e20) !important;
+    color: #fff !important;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  }
+  
+  .fc-event:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #43a047, #2e7d32) !important;
+    box-shadow: 0 6px 14px rgba(67, 160, 71, 0.5);
+  }
+  
+  /* 🗓️ Fond et texte des jours */
+  .fc-daygrid-day {
+    background: #1a1a1a !important;
+    border: 1px solid #222 !important;
+  }
+  
+  .fc-daygrid-day-number {
+    color: #e0e0e0 !important;
+    font-weight: 500;
+  }
+  
+  /* 📆 Jour actuel */
+  .fc-day-today {
+    background: rgba(46, 125, 50, 0.15) !important;
+    border: 1px solid #2e7d32 !important;
+  }
+  
+  /* ✨ Effet de survol sur un jour */
+  .fc-daygrid-day:hover {
+    background: rgba(255, 255, 255, 0.05) !important;
+    transition: background 0.3s ease;
+  }
+  

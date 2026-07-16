@@ -1,0 +1,225 @@
+/* ========================================
+   UPGRADE CSS - ANCIEN DESIGN → NOUVEAU DESIGN PREMIUM
+   Compatible avec styles1.css + ton ancien .frame
+   Palette verte professionnelle | Inter | Glassmorphism
+   ======================================== */
+
+/* === 1. POLICE & COULEURS GLOBALES (compatibilité) === */
+.frame,
+.frame * {
+    font-family: var(--font-primary, 'Inter', sans-serif) !important;
+    color: var(--color-text, #1a2332);
+}
+
+/* === 2. CONTENEUR PRINCIPAL .frame === */
+.frame {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    background: var(--color-surface);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color(border, #d1dce6));
+    box-shadow: var(--shadow-sm);
+    min-width: auto;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.frame::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(135deg, rgba(5,150,105,0.03), transparent);
+    pointer-events: none;
+    border-radius: var(--radius-lg);
+}
+
+/* === 3. COLONNES (.div) === */
+.frame .div {
+    flex: 1 1 300px;
+    min-width: 280px;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(209, 250, 229, 0.5);
+    border-radius: var(--radius-md);
+    padding: 1.25rem;
+    box-shadow: var(--shadow-xs);
+    transition: var(--transition-base);
+    margin: 0;
+}
+
+.frame .div:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--primary-light);
+}
+
+/* === 4. PHOTO (.ellipse) === */
+.frame .ellipse {
+    width: 80px;
+    height: 80px;
+    border: 3px solid var(--primary-light);
+    box-shadow: 0 4px 12px rgba(5, 150, 105, 0.15);
+    transition: var(--transition-fast);
+}
+
+.frame .ellipse:hover {
+    border-color: var(--primary);
+    transform: scale(1.05);
+}
+
+/* === 5. BADGES & STATUTS === */
+.frame .div-wrapper-2,
+.frame .mdi-success,
+.frame .mdi-success-2 {
+    background: var(--primary) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 50px;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    font-size: 0.8125rem;
+    box-shadow: 0 4px 12px rgba(5, 150, 105, 0.25);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.frame .mdi-success {
+    background: var(--success) !important;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+}
+
+.frame .mdi-success-2 {
+    background: white !important;
+    color: var(--primary) !important;
+    border: 1.5px solid var(--primary-light) !important;
+    box-shadow: var(--shadow-xs);
+}
+
+/* === 6. TEXTES === */
+.frame .text-wrapper,
+.frame .text-wrapper-2,
+.frame .text-wrapper-4,
+.frame .text-wrapper-5,
+.frame .text-wrapper-6,
+.frame .text-wrapper-7,
+.frame .text-wrapper-8 {
+    font-weight: 600;
+    color: var(--color-text);
+    margin: 0;
+}
+
+.frame .text-wrapper-3 {
+    color: var(--color-muted);
+    font-weight: 500;
+    font-size: 0.875rem;
+}
+
+/* === 7. ICÔNES (call, message, add) === */
+.frame .tdesign-call,
+.frame .lets-icons-message,
+.frame .material-symbols-add {
+    width: 36px;
+    height: 36px;
+    background: var(--primary-lighter);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition-fast);
+}
+
+.frame .tdesign-call:hover,
+.frame .lets-icons-message:hover,
+.frame .material-symbols-add:hover {
+    background: var(--primary);
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(5, 150, 105, 0.3);
+}
+
+.frame .vector,
+.frame .vector-2,
+.frame .vector-3,
+.frame .vector-4 {
+    fill: currentColor;
+}
+
+/* === 8. CARTES BLANCHES (.div-3) === */
+.frame .div-3 {
+    background: white;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    backdrop-filter: blur(6px);
+}
+
+.frame .div-3:hover {
+    box-shadow: var(--shadow-lg);
+}
+
+/* === 9. ALIGNEMENTS & ESPACES === */
+.frame .div-4,
+.frame .div-7,
+.frame .div-wrapper-3,
+.frame .div-wrapper-4 {
+    width: 100%;
+    justify-content: space-between;
+}
+
+.frame .mamam {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.frame .img-2 {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: flex-end;
+    width: auto;
+}
+
+/* === 10. RESPONSIVE === */
+@media (max-width: 992px) {
+    .frame {
+        flex-direction: column;
+        padding: 1rem;
+    }
+    .frame .div {
+        width: 100%;
+        min-width: auto;
+    }
+}
+
+@media (max-width: 576px) {
+    .frame .ellipse {
+        width: 60px;
+        height: 60px;
+    }
+    .frame .div-wrapper-2,
+    .frame .mdi-success {
+        font-size: 0.75rem;
+        padding: 0.4rem 0.8rem;
+    }
+}
+
+/* === 11. ANIMATIONS === */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.frame > .div {
+    animation: fadeInUp 0.4s ease-out;
+    animation-fill-mode: both;
+}
+
+.frame > .div:nth-child(1) { animation-delay: 0.1s; }
+.frame > .div:nth-child(2) { animation-delay: 0.2s; }
+.frame > .div:nth-child(3) { animation-delay: 0.3s; }

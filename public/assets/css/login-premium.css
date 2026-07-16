@@ -1,0 +1,253 @@
+/* ==========================================================
+   🌌 LOGIN PREMIUM - DARK EMERALD EDITION
+   Fusion du thème vert sombre + glassmorphism futuriste
+   Fond noir, accents vert émeraude, animations subtiles
+   ========================================================== */
+
+/* --- RESET --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", "Segoe UI", sans-serif;
+  }
+  
+  /* ==========================================================
+     🌑 FOND NOIR + ÉCLAIRAGE VERT ANIMÉ
+     ========================================================== */
+  .position-relative.overflow-hidden {
+    background: radial-gradient(circle at 30% 30%, #0d0d0d 0%, #000 100%);
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .position-relative.overflow-hidden::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: radial-gradient(circle at 20% 80%, rgba(16, 185, 129, 0.2), transparent 60%),
+                radial-gradient(circle at 80% 20%, rgba(67, 160, 71, 0.15), transparent 60%);
+    filter: blur(40px);
+    animation: float 18s ease-in-out infinite;
+    z-index: 0;
+  }
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-25px) scale(1.05); }
+  }
+  
+  /* ==========================================================
+     🪟 CARTE DE CONNEXION - GLASS + SHADOW
+     ========================================================== */
+  .card {
+    background: rgba(25, 25, 25, 0.75);
+    backdrop-filter: blur(16px);
+    border-radius: 18px;
+    border: 1px solid rgba(67, 160, 71, 0.2);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6),
+                0 0 25px rgba(16, 185, 129, 0.15);
+    transition: all 0.4s ease;
+    position: relative;
+    z-index: 2;
+  }
+  
+  .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7),
+                0 0 40px rgba(16, 185, 129, 0.25);
+    border-color: rgba(67, 160, 71, 0.4);
+  }
+  
+  /* ==========================================================
+     ✳️ LOGO
+     ========================================================== */
+  .logoimd {
+    width: 120px;
+    transition: transform 0.6s ease;
+    filter: drop-shadow(0 4px 8px rgba(16, 185, 129, 0.25));
+  }
+  
+  .logoimd:hover {
+    transform: scale(1.1) rotate(2deg);
+  }
+  
+  /* ==========================================================
+     🧾 TEXTES
+     ========================================================== */
+  .text-center {
+    color: #a7f3d0;
+    font-weight: 600;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+    margin-bottom: 1rem;
+  }
+  
+  .alert-info {
+    background: rgba(16, 185, 129, 0.1);
+    border: 1px solid rgba(67, 160, 71, 0.3);
+    color: #e8f5e9;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    box-shadow: 0 2px 8px rgba(16, 185, 129, 0.15);
+  }
+  
+  /* ==========================================================
+     ✍️ FORMULAIRE
+     ========================================================== */
+  .form-label {
+    color: #d8f3dc;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    font-size: 0.9rem;
+  }
+  
+  .form-control {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1.5px solid rgba(67, 160, 71, 0.3);
+    color: #fff;
+    border-radius: 10px;
+    padding: 10px 14px;
+    transition: all 0.3s ease;
+  }
+  
+  .form-control:focus {
+    background: rgba(67, 160, 71, 0.15);
+    border-color: #43a047;
+    box-shadow: 0 0 0 4px rgba(67, 160, 71, 0.25);
+    outline: none;
+    transform: scale(1.02);
+  }
+  
+  .form-control::placeholder {
+    color: #aaa;
+  }
+  
+  /* ==========================================================
+     ☑️ CHECKBOX & LIENS
+     ========================================================== */
+  .form-check-input.primary {
+    accent-color: #43a047;
+    width: 18px;
+    height: 18px;
+  }
+  
+  .form-check-label {
+    color: #eee;
+    font-weight: 500;
+  }
+  
+  a.text-primary.fw-bold {
+    color: #81c784 !important;
+    transition: all 0.3s ease;
+  }
+  
+  a.text-primary.fw-bold:hover {
+    color: #b9f6ca !important;
+    text-shadow: 0 0 8px rgba(167, 243, 208, 0.5);
+  }
+  
+  /* ==========================================================
+     🚀 BOUTON CONNEXION
+     ========================================================== */
+  .btn-primary {
+    background: linear-gradient(135deg, #1b5e20, #2e7d32);
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 0.05em;
+    padding: 0.9rem 1.2rem;
+    width: 100%;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(67, 160, 71, 0.3);
+  }
+  
+  .btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent);
+    transition: left 0.6s;
+  }
+  
+  .btn-primary:hover {
+    transform: translateY(-3px) scale(1.02);
+    background: linear-gradient(135deg, #2e7d32, #43a047);
+    box-shadow: 0 10px 25px rgba(67, 160, 71, 0.4);
+  }
+  
+  .btn-primary:hover::before {
+    left: 100%;
+  }
+  
+  /* ==========================================================
+     💬 BAS DE PAGE
+     ========================================================== */
+  .d-flex.align-items-center.justify-content-center p {
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 500;
+  }
+  
+  .d-flex.align-items-center.justify-content-center a {
+    color: #81c784;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  
+  .d-flex.align-items-center.justify-content-center a:hover {
+    color: #b9f6ca;
+    text-shadow: 0 0 10px rgba(167, 243, 208, 0.7);
+  }
+  
+  /* ==========================================================
+     🌠 ANIMATIONS APPARITION
+     ========================================================== */
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(25px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .card-body > * {
+    animation: fadeInUp 0.8s ease-out forwards;
+    opacity: 0;
+  }
+  
+  .card-body > *:nth-child(1) { animation-delay: 0.1s; }
+  .card-body > *:nth-child(2) { animation-delay: 0.2s; }
+  .card-body > *:nth-child(3) { animation-delay: 0.3s; }
+  .card-body > *:nth-child(4) { animation-delay: 0.4s; }
+  .card-body > *:nth-child(5) { animation-delay: 0.5s; }
+  .card-body > *:nth-child(6) { animation-delay: 0.6s; }
+  
+  /* ==========================================================
+     📱 RESPONSIVE
+     ========================================================== */
+  @media (max-width: 768px) {
+    .col-md-8.col-lg-6.col-xxl-3 {
+      max-width: 90%;
+    }
+  
+    .card {
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+  
+    .btn-primary {
+      font-size: 1rem;
+      padding: 0.8rem;
+    }
+  }
+  
